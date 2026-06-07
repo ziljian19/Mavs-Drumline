@@ -4,14 +4,23 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { User } from "@prisma/client";
+type User = {
+  id: string;
+  name: string | null;
+  email: string;
+  image: string | null;
+  phone: string | null;
+  instrument: string | null;
+  bio: string | null;
+  joinedYear: number | null;
+};
 
 const schema = z.object({
   name: z.string().min(2, "Name required"),
   phone: z.string().optional(),
   instrument: z.string().optional(),
   bio: z.string().max(500).optional(),
-  joinedYear: z.coerce.number().int().min(2000).max(new Date().getFullYear()).optional().or(z.literal("")),
+  joinedYear: z.number().int().min(2000).max(new Date().getFullYear()).optional(),
 });
 
 type FormData = z.infer<typeof schema>;

@@ -13,7 +13,7 @@ const schema = z.object({
   eventName: z.string().min(2, "Event name required"),
   eventDate: z.string().min(1, "Date required"),
   eventLocation: z.string().optional(),
-  groupSize: z.coerce.number().positive().optional(),
+  groupSize: z.number().positive().optional(),
   message: z.string().max(2000).optional(),
 });
 

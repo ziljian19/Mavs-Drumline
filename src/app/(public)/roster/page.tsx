@@ -8,7 +8,7 @@ export default async function RosterPage() {
     orderBy: [{ section: "asc" }, { order: "asc" }, { name: "asc" }],
   });
 
-  const sections = [...new Set(members.map((m) => m.section ?? "Other"))];
+  const sections = [...new Set(members.map((m) => m.section ?? "Other"))] as string[];
 
   return (
     <div className="pt-24 pb-24">
@@ -20,7 +20,7 @@ export default async function RosterPage() {
         </div>
 
         <div className="mt-16 space-y-12">
-          {sections.map((section) => (
+          {sections.map((section: string) => (
             <div key={section}>
               <h2 className="font-display text-3xl text-blue-400 mb-6">{section.toUpperCase()}</h2>
               <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">

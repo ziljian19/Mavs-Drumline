@@ -39,7 +39,7 @@ export default async function BlogPage() {
                 {post.excerpt && <p className="mt-2 text-sm text-gray-400 line-clamp-3">{post.excerpt}</p>}
                 {post.tags.length > 0 && (
                   <div className="mt-3 flex gap-2 flex-wrap">
-                    {post.tags.map((tag) => (
+                    {(post.tags as string[]).map((tag: string) => (
                       <span key={tag} className="text-xs px-2 py-0.5 rounded-full bg-blue-900/30 text-blue-300">
                         {tag}
                       </span>
