@@ -1,8 +1,8 @@
 export function AboutSection() {
   const stats = [
-    { value: "10+", label: "Years of Performance" },
-    { value: "50+", label: "Members Strong" },
-    { value: "200+", label: "Events Performed" },
+    { value: "2003", label: "Year Founded" },
+    { value: "20+", label: "Seasons of Excellence" },
+    { value: "2", label: "NBA All-Star Appearances" },
     { value: "1", label: "Championship City" },
   ];
 
@@ -16,13 +16,15 @@ export function AboutSection() {
               PRECISION.<br />PASSION.<br />POWER.
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-gray-400">
-              The Mavs Drumline is one of Dallas&apos;s premier percussion ensembles, delivering
-              high-energy performances that electrify crowds at NBA games, corporate events,
-              festivals, and more.
+              Founded in 2003, the Mavs Drumline is the official drumline of the Dallas
+              Mavericks — bringing explosive live percussion to every home game on the
+              Michelob Ultra Sound Stage. Known for high-energy beats and precision, we&apos;ve
+              earned our reputation as one of the NBA&apos;s top performers.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-gray-400">
-              Our members represent some of the most talented musicians in the region, united
-              by a shared commitment to excellence and a love for the art of drumline.
+              From the 2006 NBA All-Star Game in Houston to the 2010 All-Star Game at AT&amp;T
+              Stadium in Arlington, the Mavs Drumline is more than entertainment — it&apos;s a
+              tradition of excellence that keeps fans on their feet.
             </p>
           </div>
 

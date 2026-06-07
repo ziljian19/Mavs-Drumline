@@ -3,11 +3,15 @@ import { prisma } from "@/lib/prisma";
 import { formatDate } from "@/lib/utils";
 
 async function getLatestPosts() {
-  return prisma.blogPost.findMany({
-    where: { published: true },
-    orderBy: { publishedAt: "desc" },
-    take: 3,
-  });
+  try {
+    return await prisma.blogPost.findMany({
+      where: { published: true },
+      orderBy: { publishedAt: "desc" },
+      take: 3,
+    });
+  } catch {
+    return [];
+  }
 }
 
 export async function BlogPreview() {

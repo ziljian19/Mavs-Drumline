@@ -4,11 +4,15 @@ import { formatDate } from "@/lib/utils";
 import { Calendar, MapPin } from "lucide-react";
 
 async function getUpcomingEvents() {
-  return prisma.event.findMany({
-    where: { published: true, startDate: { gte: new Date() } },
-    orderBy: { startDate: "asc" },
-    take: 3,
-  });
+  try {
+    return await prisma.event.findMany({
+      where: { published: true, startDate: { gte: new Date() } },
+      orderBy: { startDate: "asc" },
+      take: 3,
+    });
+  } catch {
+    return [];
+  }
 }
 
 export async function EventsPreview() {

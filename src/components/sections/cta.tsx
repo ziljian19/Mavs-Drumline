@@ -8,8 +8,8 @@ export function CtaSection() {
           READY TO BRING THE NOISE?
         </h2>
         <p className="mx-auto mt-6 max-w-xl text-lg text-blue-100">
-          Whether it&apos;s a corporate event, sports game, or community festival —
-          the Mavs Drumline delivers an unforgettable experience.
+          The Mavs Drumline sets the tone, drives the excitement, and promises
+          you won&apos;t forget what it&apos;s like to be a Dallas Mavericks fan.
         </p>
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
           <Link

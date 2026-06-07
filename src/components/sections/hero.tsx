@@ -26,8 +26,9 @@ export function HeroSection() {
           <span className="block text-blue-400">DRUMLINE</span>
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-lg text-gray-300">
-          Elite percussion performance bringing energy, precision, and power to
-          every event. From courtside to the main stage.
+          The official drumline of the Dallas Mavericks — delivering high-energy
+          live percussion, crowd-moving performances, and the rhythm that drives
+          Mavs game day since 2003.
         </p>
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
           <Link

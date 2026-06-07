@@ -12,7 +12,7 @@ export function Footer() {
               MAVS DRUMLINE
             </Link>
             <p className="mt-3 text-sm text-gray-400">
-              Elite percussion performance. Available for events, shows, and special appearances.
+              The official drumline of the Dallas Mavericks. Founded in 2003, delivering live percussion, energy, and entertainment to Mavs games and events.
             </p>
           </div>
           <div>

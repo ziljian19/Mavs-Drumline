@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s | Mavs Drumline",
   },
   description:
-    "The official home of the Mavs Drumline — elite percussion performance, booking, and member portal.",
+    "The official drumline of the Dallas Mavericks. Founded in 2003, bringing high-energy live percussion, crowd engagement, and professional showmanship to Mavs games and events.",
   metadataBase: new URL("https://mavsdrumline.com"),
   openGraph: {
     type: "website",
